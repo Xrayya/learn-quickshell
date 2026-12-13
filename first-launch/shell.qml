@@ -1,6 +1,7 @@
 import QtQuick
 import Quickshell
 
+// changing this to floating window require anchor property to be unset and it makes the panel floating like normal app instead
 PanelWindow {
     implicitWidth: 600
     implicitHeight: 48
