@@ -3,7 +3,7 @@ import Quickshell
 
 PanelWindow {
     implicitWidth: 600
-    implicitHeight: 36
+    implicitHeight: 48
     anchors {
         left: true
         right: true
@@ -23,6 +23,7 @@ PanelWindow {
             width: 8
             height: 8
             radius: 4
+            anchors.verticalCenter: parent.verticalCenter
             color: "#00ff88"
         }
         Text {
@@ -32,11 +33,23 @@ PanelWindow {
         }
     }
 
-    Text {
-        text: "Hello, shell!"
-        anchors.centerIn: parent
-        color: "#8888aa"
-        font.pixelSize: 14
+    Column {
+        anchors {
+            top: parent.top
+            horizontalCenter: parent.horizontalCenter
+            topMargin: 2
+        }
+
+        Text {
+            text: "Hello, shell!"
+            color: "#8888aa"
+            font.pixelSize: 14
+        }
+        Text {
+            text: "Hello, shell 2!"
+            color: "#8888aa"
+            font.pixelSize: 14
+        }
     }
 
     Text {
